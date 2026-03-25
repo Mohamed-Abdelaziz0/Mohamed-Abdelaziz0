@@ -5,7 +5,6 @@
 ---
 
 ## 💡 About Me
-- 🎓 Computer Science Student (Expected 2026)  
 - 📊 Skilled in Data Analysis & Visualization  
 - 📈 Experienced in Power BI, Excel, SQL, Python  
 - 🚀 Building real-world data projects  
